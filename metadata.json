@@ -1,0 +1,6 @@
+{
+  "name": "KienTrucBIM 3D",
+  "description": "Ứng dụng thiết kế kiến trúc 2D/3D, kết cấu móng - cột - tường - mái tự động và hệ thống cơ điện nước MEP thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
